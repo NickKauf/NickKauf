@@ -10,4 +10,4 @@
 
 I work with communities at the intersection of digital and physical places, and study how media and computation connect with cities and urban life, both historically and in the XR/AI era. 
 
-I lead partnerships and ecosystem at [inCitu](https://www.incitu.us)., and volunteer with [XR Guild](https://www.xrguild.org), and [tanitXR](https://www.tanitxr.org)
+I lead partnerships and ecosystem at [inCitu](https://www.incitu.us), and volunteer with [XR Guild](https://www.xrguild.org), and [tanitXR](https://www.tanitxr.org)
