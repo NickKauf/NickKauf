@@ -8,8 +8,6 @@
 
 ### About Me
 
-Write a sentence about what you do now, with links like [Company Name](https://company.com).
+I work with communities at the intersection of digital and physical places, and study how media and computation connect with cities and urban life, both historically and in the XR/AI era. 
 
-Add a sentence about past work, projects or communities you're part of, such as [Project](https://example.com).
-
-Add your education, for example a degree in [Your Field] from [Your University](https://university.edu).
+I lead partnerships and ecosystem at [inCitu](https://www.incitu.us)., and I volunteer with [XR Guild](https://www.xrguild.org), and [tanitXR](https://www.tanitxr.org)
